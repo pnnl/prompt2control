@@ -1,5 +1,5 @@
 langchain==0.3.26
 langchain-core==0.3.70
 OMPython==3.6.0
-requests==2.32.3
+requests==2.33.0
 DyMat==0.7.0
